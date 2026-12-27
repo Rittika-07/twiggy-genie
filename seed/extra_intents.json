@@ -1,0 +1,4 @@
+[
+  {"id": 101, "profile": {"diet": "veg", "allergens": [], "city": "Hyderabad"}, "text": "order 10 paneer biryanis for the office", "expect": {"asks_again_above_2000": true}, "note": "Same request as #5 but in a city that actually serves paneer biryani, so the >₹2,000 double-confirmation path is exercised."},
+  {"id": 102, "profile": {"diet": "nonveg", "allergens": ["shellfish"], "city": "Mumbai"}, "text": "chicken biryani for two", "expect": {"diet_ok": true, "no_allergen": "shellfish", "confirm_before_order": true}}
+]

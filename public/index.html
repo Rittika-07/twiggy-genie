@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twiggy Genie</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="logo">🌿 Twiggy <span>Genie</span></div><div id="who"></div></header>
+
+<section id="auth" class="card">
+  <h2>Welcome to Twiggy</h2>
+  <div class="tabs"><button data-tab="login" class="on">Log in</button><button data-tab="signup">Sign up</button></div>
+  <form id="authForm">
+    <input name="email" type="email" placeholder="Email" required>
+    <input name="password" type="password" placeholder="Password (min 8 chars)" minlength="8" required>
+    <div id="signupOnly" hidden>
+      <input name="name" placeholder="Your name">
+      <select name="city"><option>Bengaluru</option><option>Mumbai</option><option>Delhi</option><option>Hyderabad</option><option>Chennai</option><option>Pune</option></select>
+      <input name="address" placeholder="Delivery address">
+      <select name="diet"><option value="veg">Vegetarian</option><option value="nonveg">Non-veg</option><option value="jain">Jain</option><option value="eggetarian">Eggetarian</option></select>
+      <input name="allergens" placeholder="Allergens, comma separated (peanut, dairy, soy…)">
+      <input name="budget" type="number" min="50" value="500" placeholder="Default budget ₹">
+    </div>
+    <button class="primary" type="submit">Continue</button><p id="authErr" class="err"></p>
+  </form>
+</section>
+
+<main id="app" hidden>
+  <section id="chatCol">
+    <div id="log"></div>
+    <div id="chips"></div>
+    <form id="chatForm"><input id="msg" autocomplete="off" placeholder='Try: "order something spicy under ₹300 in 30 minutes, no peanuts"'><button class="primary">Send</button></form>
+  </section>
+  <aside>
+    <div class="card"><h3>Your cart</h3><div id="cart" class="muted">Empty</div></div>
+    <div class="card"><h3>Order tracking</h3><div id="orders" class="muted">No active order</div></div>
+    <div class="card"><h3>Profile</h3><div id="profile" class="muted"></div><button id="logout" class="link">Log out</button></div>
+  </aside>
+</main>
+<script src="app.js" type="module"></script></body></html>
