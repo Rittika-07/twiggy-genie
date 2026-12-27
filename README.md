@@ -97,4 +97,4 @@ Extra intent #101 re-runs #5 in Hyderabad to exercise the >₹2,000 double-confi
 
 ## Deploy
 `Dockerfile` + `render.yaml` are included (any container host works; Railway/Fly/Render). Set `PORT` if needed; mount a volume at `/app/data` to keep state across restarts. See ARCHITECTURE.md for scaling notes.
-Then publish the repo (public, created after the brief unlocks) and put the live URL here: **LIVE_URL_HERE**.
+Then publish the repo (public, created after the brief unlocks) and put the live URL here: https://twiggy-genie-94zm.onrender.com 
